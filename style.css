@@ -1,0 +1,25 @@
+
+
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100dvh;                /* Define a altura do pai como 100% da altura da tela */
+    width: 100dvw;    
+    transition: 300ms;}
+
+
+
+.dark-mode {
+    color:rgb(240, 240, 240) ;
+    background-color: rgb(13,13,13);
+    
+}
+
+button{
+
+     color:rgb(0, 0, 0) ;
+    background-color: rgb(255, 255, 255);
+}
